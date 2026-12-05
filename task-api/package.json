@@ -1,0 +1,21 @@
+{
+  "name": "task-api",
+  "version": "1.0.0",
+  "description": "Task management REST API: layered Express 5 service with validation and tests",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch --env-file=.env src/server.js",
+    "test": "NODE_ENV=test node --test tests/"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "helmet": "^8.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}
